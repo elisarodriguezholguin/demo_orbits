@@ -44,10 +44,10 @@ class _LoadingPageState extends State<LoadingPage> {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             // Icono de Escudo de tu diseño
-            const Icon(
-              Icons.shield_rounded,
-              size: 80,
-              color: Color(0xFF163E49),
+            Image.asset(
+              'lib/assets/images/logo_orbix.png',
+              width: 100,
+              height: 100,
             ),
             const SizedBox(height: 20),
             // Texto del Banco

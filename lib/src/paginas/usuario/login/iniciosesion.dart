@@ -28,11 +28,11 @@ class _InicioSesionPageState extends State<InicioSesionPage> {
             child: Column(
               children: [
                 const SizedBox(height: 60),
-                // Icono de Escudo representativo
-                const Icon(
-                  Icons.shield_rounded,
-                  size: 70,
-                  color: Color(0xFF163E49),
+                // Logo Orbix
+                Image.asset(
+                  'lib/assets/images/logo_orbix.png',
+                  width: 70,
+                  height: 70,
                 ),
                 const SizedBox(height: 10),
                 const Text(
